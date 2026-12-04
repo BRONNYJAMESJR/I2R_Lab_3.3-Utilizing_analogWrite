@@ -1,0 +1,33 @@
+int green = 11;
+int blue = 10;
+int red = 9;
+
+void setup() {
+  pinMode(red, OUTPUT);
+  pinMode(green, OUTPUT);
+  pinMode(blue, OUTPUT);
+}
+
+void loop(){
+  analogWrite(red, 255);
+  delay(1000);
+  analogWrite(red, 102);
+  delay(1000);
+  analogWrite(red, 0);
+  delay(1000);
+
+  analogWrite(green, 255);
+  delay(1000);
+  analogWrite(green, 102);
+  delay(1000);
+  analogWrite(green, 0);
+  delay(1000);
+
+  analogWrite(blue, 255);
+  delay(1000);
+  analogWrite(blue, 102);
+  delay(1000);
+  analogWrite(blue, 0);
+  delay(1000);
+}
+
